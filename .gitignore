@@ -1,0 +1,9 @@
+slprj/
+*.slxc
+*.asv
+*.m~
+*.autosave
+*.bak
+*.log
+*.tmp
+.vscode/
